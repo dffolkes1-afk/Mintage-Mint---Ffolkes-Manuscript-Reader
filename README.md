@@ -1318,4 +1318,190 @@ STATUS:
         document.getElementById('search-results').innerHTML = `<p>Query results for: <strong>${query}</strong> will appear here.</p>`;
     }
 </script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Dividend Global</title>
+<meta name="description" content="Global Crypto Dividend Tracker & Distribution Platform.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+  <h1>Crypto Dividend Global</h1>
+  <p>Track, display, and manage your crypto dividends worldwide</p>
+</header>
+
+<section id="dividend-tracker">
+  <h2>Real-time Dividend Dashboard</h2>
+  <p>Total dividends collected: <span id="total-dividends">0</span> USD</p>
+  <p>Next payout: <span id="next-payout">--:--:--</span></p>
+  <button onclick="simulateDividend()">Add Sample Dividend</button>
+</section>
+
+<footer>
+  <p>Crypto Dividend Global © 2025 – Dwayne Ffolkes</p>
+</footer>
+
+<script src="scripts/dividend.js"></script>
+</body>
+</html>
+let totalDividends = 0;
+
+function simulateDividend() {
+    const randomAmount = Math.floor(Math.random() * 50) + 1; // Random USD
+    totalDividends += randomAmount;
+    document.getElementById("total-dividends").textContent = totalDividends.toFixed(2);
+}
+
+// Optional: countdown for next payout
+function updatePayoutTime() {
+    const now = new Date();
+    const nextPayout = new Date(now.getTime() + 3600000); // 1 hour from now
+    document.getElementById("next-payout").textContent = nextPayout.toLocaleTimeString();
+}
+
+setInterval(updatePayoutTime, 1000);
+updatePayoutTime();
+# Crypto Dividend Global (CDG)
+
+Crypto Dividend Global is a **real-time dividend tracking platform** for cryptocurrency users worldwide.
+
+## Features
+- Real-time dividend updates
+- Tokenized payout simulation
+- Global dashboard
+- Modular architecture for future AI integration
+
+## Setup
+1. Clone repository: `git clone <repo-url>`
+2. Open `index.html` in a browser
+3. Explore dividend tracking features
+
+## Future Plans
+- Connect to live blockchain APIs
+- AI-driven prediction engine for payouts
+- Interactive dashboards and visualizations
+- Mobile and desktop versions
+## Global Dividend Intelligence
+
+Mintage now supports a **Global Dividend Intelligence module**, providing:
+
+- Real-time crypto & token dividend tracking
+- Forecasts of monthly payouts and market trends
+- Curated financial news with sentiment highlights
+- Interactive simulation for portfolio insights
+- Integration with Mintage heartbeat & memory modules
+
+> This module is designed to showcase predictive intelligence while Mintage evolves.  
+> Currently, feeds and forecasts are placeholders for AI-enhanced functionality.
+<section id="dividend-intelligence">
+  <h2>Global Dividend Intelligence</h2>
+  
+  <!-- Dividend Feed -->
+  <div id="dividend-feed">
+    <h3>Live Dividend Feed (Simulated)</h3>
+    <ul>
+      <li>BTC Token: 0.0025 BTC</li>
+      <li>ETH Token: 0.015 ETH</li>
+      <li>MNT Token: 50 MNT</li>
+    </ul>
+  </div>
+
+  <!-- Forecast Panel -->
+  <div id="forecast-panel">
+    <h3>Forecasted Dividends</h3>
+    <canvas id="forecast-chart" width="400" height="200"></canvas>
+  </div>
+
+  <!-- News Panel -->
+  <div id="dividend-news">
+    <h3>Market News & Insights</h3>
+    <ul>
+      <li>Crypto markets show stability in early December</li>
+      <li>New DeFi protocol announces dividends</li>
+      <li>Mintage AI simulates next month’s projections</li>
+    </ul>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+// Example Forecast Chart (placeholder data)
+const ctx = document.getElementById('forecast-chart').getContext('2d');
+const forecastChart = new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+        datasets: [{
+            label: 'Projected Dividends',
+            data: [0.02, 0.025, 0.03, 0.035],
+            borderColor: 'rgba(0, 123, 255, 1)',
+            backgroundColor: 'rgba(0, 123, 255, 0.2)',
+            fill: true,
+        }]
+    },
+    options: { responsive: true, plugins: { legend: { display: true } } }
+});
+</script>
+<section id="news-feed">
+  <h2>Market & Dividend Highlights</h2>
+  <div class="news-card">
+    <img src="assets/gleaner_snapshot.png" alt="Gleaner Snapshot" width="100%">
+    <p>Headline: Crypto markets stabilize in early December.</p>
+  </div>
+  <div class="news-card">
+    <img src="assets/star_snapshot.png" alt="Star Snapshot" width="100%">
+    <p>Headline: DeFi token payouts announced for investors.</p>
+  </div>
+</section>
+.news-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+.news-card:hover {
+  transform: scale(1.02);
+}
+[Global Signals] → [Mintage Ingestion Layer] → [Signal Interpretation Engine] → [Mintage Media Dashboard]
+<section id="media-dashboard">
+  <h2>Mintage Media Dashboard</h2>
+  <p>Aggregated global signals and trend forecasts will appear here.</p>
+  <div class="media-feed">
+    <p>[Sample Signal 1: Digital Asset Trend]</p>
+    <p>[Sample Signal 2: Market Signal]</p>
+    <p>[Sample Signal 3: Manuscript Analysis Insight]</p>
+  </div>
+</section>
+<section id="media-dashboard">
+  <h2>Mintage Media Dashboard</h2>
+  <p>Aggregated global signals and trend forecasts will appear here.</p>
+  <div class="media-feed">
+    <p>[Sample Signal 1: Digital Asset Trend]</p>
+    <p>[Sample Signal 2: Market Signal]</p>
+    <p>[Sample Signal 3: Manuscript Analysis Insight]</p>
+  </div>
+</section>
+<section id="media-dashboard">
+  <h2>Mintage Media Dashboard</h2>
+  <p>Aggregated global signals and trend forecasts will appear here.</p>
+  <div class="media-feed">
+    <p>[Sample Signal 1: Digital Asset Trend]</p>
+    <p>[Sample Signal 2: Market Signal]</p>
+    <p>[Sample Signal 3: Manuscript Analysis Insight]</p>
+  </div>
+</section>
+<section id="media-dashboard">
+  <h2>Mintage Media Dashboard</h2>
+  <p>Aggregated global signals and trend forecasts will appear here.</p>
+  <div class="media-feed">
+    <p>[Sample Signal 1: Digital Asset Trend]</p>
+    <p>[Sample Signal 2: Market Signal]</p>
+    <p>[Sample Signal 3: Manuscript Analysis Insight]</p>
+  </div>
+</section>

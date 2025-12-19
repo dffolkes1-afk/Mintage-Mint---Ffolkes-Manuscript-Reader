@@ -1,4 +1,4 @@
-# MINTAGE
+#Okay com
 
 **Mintage** is a digital infrastructure foundation for memory, identity, and autonomous systems.
 

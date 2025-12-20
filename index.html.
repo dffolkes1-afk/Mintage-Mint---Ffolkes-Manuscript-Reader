@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mintage Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Mintage Explorer</h1>
+    <p>Self-Upgrading System Interface</p>
+  </header>
+
+  <main>
+    <section id="modules">
+      <h2>Modules</h2>
+      <ul>
+        <li>Memory</li>
+        <li>Manuscripts</li>
+        <li>Signal Structures</li>
+      </ul>
+    </section>
+
+    <section id="video-placeholder">
+      <h2>Immersive Content</h2>
+      <video src="assets/preview.mp4" controls autoplay muted loop>
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Dwayne Ffolkes</p>
+  </footer>
+
+  <script src="heartbeat.js"></script>
+</body>
+</html>

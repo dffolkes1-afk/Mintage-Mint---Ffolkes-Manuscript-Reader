@@ -1318,4 +1318,300 @@ STATUS:
         document.getElementById('search-results').innerHTML = `<p>Query results for: <strong>${query}</strong> will appear here.</p>`;
     }
 </script>
+## Interactive Systems & Game Engine
 
+Mintage is designed to host **next-generation interactive experiences**, combining games, AI, memory logic, and identity.  
+
+This is **not just games** — this is a **living digital ecosystem** where every interaction is remembered, every world evolves, and characters react intelligently.
+
+### Current Demo / Early Access
+
+- **Prediction Game Engine** – Test market & crypto predictions in real-time.
+- **Memory Logic Test** – Interactive modules that store and respond to user choices.
+- **Character Interaction Demo** – Jacob-inspired AI avatar that observes and remembers actions.
+- **Signal-based Micro Games** – Small modules to demonstrate Mintage heartbeat and system logic.
+
+### Game Engine Architecture (Web Runtime)
+
+The **Mintage Runtime Engine** enables developers and users to:
+- Load games/modules instantly in-browser
+- Leverage **heartbeat.js** for real-time system updates
+- Connect modules to **persistent memory structures**
+- Use AI as **observer and guide**, not controller
+- Extend modules dynamically without system downtime
+
+### Downloadable Runtime (Future)
+
+A lightweight runtime will allow:
+- Offline gameplay + sync
+- AI & memory layer integration
+- Expansion packs and new modules
+- Paid / gated access after early free release
+
+### AI Integration in Games
+
+- AI reads **heartbeat signals**
+- AI interprets **stored memory structures**
+- AI responds within defined **identity and logic constraints**
+- AI evolves alongside the system without overriding it
+
+> **Rule:** AI reads the world. The world defines AI. Mintage maintains sovereignty.
+
+### Types of Modules / Games
+
+- Signal-based prediction games  
+- Narrative & memory games  
+- Manuscript decoding modules  
+- Character-driven experiences  
+- Truth & logic challenges  
+
+### Future Vision
+
+- Expand **search and truth engines** into gameplay  
+- Integrate **immersive video** and interactive characters  
+- Modular expansion for **community-developed content**  
+- Full ecosystem of AI-observed, memory-driven experiences
+
+### Next Steps for Live Demo
+
+1. Add one **prediction game module** to showcase engine logic.  
+2. Integrate **character AI demo** using heartbeat and memory.  
+3. Expand **interactive memory tests** as proof-of-concept.  
+4. Begin small **webGL / Canvas mini games** for immersive experience.  
+5. Prepare **downloadable runtime** for offline testing and scaling.
+
+---
+<!-- INTERACTIVE MODULES / GAME ENGINE -->
+<section id="interactive-modules">
+  <h2>Interactive Systems & Game Engine</h2>
+  <p>Mintage hosts next-generation interactive experiences with AI, memory logic, and evolving worlds.</p>
+
+  <!-- Prediction Game Placeholder -->
+  <div class="module" id="prediction-game">
+    <h3>Prediction Game Engine</h3>
+    <p>Test markets & crypto predictions. Real-time logic driven by system heartbeat.</p>
+    <button onclick="runPredictionGame()">Start Demo</button>
+    <div id="prediction-output"></div>
+  </div>
+
+  <!-- Mini Games Placeholder -->
+  <div class="module" id="mini-games">
+    <h3>Signal-based Mini Games</h3>
+    <p>Small interactive modules to demonstrate system logic and memory behavior.</p>
+    <button onclick="runMiniGame()">Launch Game</button>
+    <div id="mini-game-output"></div>
+  </div>
+
+  <!-- Character / AI Demo -->
+  <div class="module" id="character-ai">
+    <h3>Character Interaction Demo</h3>
+    <p>Jacob-inspired AI avatar observes and reacts to user choices.</p>
+    <img src="assets/avatar_placeholder.png" alt="Character Avatar" width="200">
+    <button onclick="interactWithAI()">Interact</button>
+    <div id="ai-output"></div>
+  </div>
+
+  <!-- Search / Truth Engine -->
+  <div class="module" id="search-truth-engine">
+    <h3>Truth & Memory Search Engine</h3>
+    <input type="text" id="search-query" placeholder="Enter query..." />
+    <button onclick="executeSearch()">Search</button>
+    <div id="search-results"></div>
+  </div>
+</section>
+
+<script>
+  // Heartbeat Log (Live Update)
+  const heartbeatLog = document.getElementById('heartbeat-log');
+  (function heartbeat() {
+    const now = new Date().toLocaleTimeString();
+    heartbeatLog.textContent = `Mintage Heartbeat Active: ${now}`;
+    console.log(`Heartbeat: ${now}`);
+    setTimeout(heartbeat
+  // Heartbeat Log (Live Update)
+  const heartbeatLog = document.getElementById('heartbeat-log');
+  (function heartbeat() {
+    const now = new Date().toLocaleTimeString();
+    heartbeatLog.textContent = `Mintage Heartbeat Active: ${now}`;
+    console.log(`Heartbeat: ${now}`);
+    setTimeout(heartbeat, 5000); // Pulse every 5 seconds
+  })();
+
+  // Prediction Game Engine (Placeholder)
+  function runPredictionGame() {
+    const output = document.getElementById('prediction-output');
+    const choices = ['Bull Market', 'Bear Market', 'Flat Market'];
+    const randomChoice = choices[Math.floor(Math.random() * choices.length)];
+    output.innerHTML = `<p>System Prediction: <strong>${randomChoice}</strong></p>`;
+  }
+
+  // Mini Game Demo (Placeholder)
+  function runMiniGame() {
+    const output = document.getElementById('mini-game-output');
+    const randomScore = Math.floor(Math.random() * 1000);
+    output.innerHTML = `<p>Mini-Game Score: <strong>${randomScore}</strong></p>`;
+  }
+
+  // AI / Character Interaction (Placeholder)
+  function interactWithAI() {
+    const output = document.getElementById('ai-output');
+    const responses = [
+      "Jacob observes silently.",
+      "Jacob analyzes your input.",
+      "Jacob reacts with curiosity."
+    ];
+    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+    output.innerHTML = `<p>${randomResponse}</p>`;
+  }
+
+  // Search / Truth Engine (Placeholder)
+  function executeSearch() {
+    const query = document.getElementById('search-query').value;
+    const results = document.getElementById('search-results');
+    results.innerHTML = `<p>Query results for: <strong>${query}</strong> will appear here.</p>`;
+  }
+</script>
+  // Heartbeat Log (Live Update)
+  const heartbeatLog = document.getElementById('heartbeat-log');
+  (function heartbeat() {
+    const now = new Date().toLocaleTimeString();
+    heartbeatLog.textContent = `Mintage Heartbeat Active: ${now}`;
+    console.log(`Heartbeat: ${now}`);
+    setTimeout(heartbeat, 5000); // Pulse every 5 seconds
+  })();
+
+  // Prediction Game Engine (Placeholder)
+  function runPredictionGame() {
+    const output = document.getElementById('prediction-output');
+    const choices = ['Bull Market', 'Bear Market', 'Flat Market'];
+    const randomChoice = choices[Math.floor(Math.random() * choices.length)];
+    output.innerHTML = `<p>System Prediction: <strong>${randomChoice}</strong></p>`;
+  }
+
+  // Mini Game Demo (Placeholder)
+  function runMiniGame() {
+    const output = document.getElementById('mini-game-output');
+    const randomScore = Math.floor(Math.random() * 1000);
+    output.innerHTML = `<p>Mini-Game Score: <strong>${randomScore}</strong></p>`;
+  }
+
+  // AI / Character Interaction (Placeholder)
+  function interactWithAI() {
+    const output = document.getElementById('ai-output');
+    const responses = [
+      "Jacob observes silently.",
+      "Jacob analyzes your input.",
+      "Jacob reacts with curiosity."
+    ];
+    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+    output.innerHTML = `<p>${randomResponse}</p>`;
+  }
+
+  // Search / Truth Engine (Placeholder)
+  function executeSearch() {
+    const query = document.getElementById('search-query').value;
+    const results = document.getElementById('search-results');
+    results.innerHTML = `<p>Query results for: <strong>${query}</strong> will appear here.</p>`;
+  }
+</script>
+<!-- Prediction Game -->
+<section id="prediction-game">
+    <h2>Market Prediction Engine</h2>
+    <button class="game-btn" onclick="runPredictionGame()">Run Prediction</button>
+    <div id="prediction-output"></div>
+</section>
+
+<!-- Mini Game -->
+<section id="mini-game">
+    <h2>Mini Game Demo</h2>
+    <button class="game-btn" onclick="runMiniGame()">Start Mini Game</button>
+    <div id="mini-game-output"></div>
+</section>
+
+<!-- AI Character Interaction -->
+<section id="character-module">
+    <h2>Interactive Character Demo</h2>
+    <button class="game-btn" onclick="interactWithAI()">Interact with Jacob</button>
+    <div id="ai-output"></div>
+    <img src="assets/avatar_placeholder.png" alt="Jacob Avatar">
+</section>
+
+<!-- Search / Truth Engine -->
+<section id="search-engine">
+    <h2>Truth & Memory Search Engine</h2>
+    <input type="text" id="search-query" placeholder="Enter query...">
+    <button onclick="executeSearch()">Search</button>
+    <div id="search-results"></div>
+</section>
+<!-- Prediction Game -->
+<section id="prediction-game">
+    <h2>Market Prediction Engine</h2>
+    <button class="game-btn" onclick="runPredictionGame()">Run Prediction</button>
+    <div id="prediction-output"></div>
+</section>
+
+<!-- Mini Game -->
+<section id="mini-game">
+    <h2>Mini Game Demo</h2>
+    <button class="game-btn" onclick="runMiniGame()">Start Mini Game</button>
+    <div id="mini-game-output"></div>
+</section>
+
+<!-- AI Character Interaction -->
+<section id="character-module">
+    <h2>Interactive Character Demo</h2>
+    <button class="game-btn" onclick="interactWithAI()">Interact with Jacob</button>
+    <div id="ai-output"></div>
+    <img src="assets/avatar_placeholder.png" alt="Jacob Avatar">
+</section>
+
+<!-- Search / Truth Engine -->
+<section id="search-engine">
+    <h2>Truth & Memory Search Engine</h2>
+    <input type="text" id="search-query" placeholder="Enter query...">
+    <button onclick="executeSearch()">Search</button>
+    <div id="search-results"></div>
+</section> and    ## Usage Instructions
+
+To start exploring Mintage:
+
+1. Open `index.html` in a modern browser.
+2. Ensure `heartbeat.js` is loaded in the same directory.
+3. Launch the page to activate the heartbeat engine.
+4. Explore modules in `mintage/` to test memory, manuscripts, and signal structures.
+5. (Future) Watch embedded immersive videos and interactive content.
+
+---
+
+## Video / Immersive Content Placeholder
+
+We plan to integrate short character-driven videos to showcase system style and logic.  
+Currently, this is a placeholder:
+
+`<video src="assets/preview.mp4" controls autoplay muted loop></video>`
+
+---
+
+## Contact / Links
+
+- Creator: Dwayne Ffolkes  
+- Email: [your email here]  
+- GitHub Repository: [link to repository]  
+- Website / Live Demo: [link to live version]
+
+---
+
+## Optional: Badges & Status Indicators
+
+```markdown
+![Repository Status](https://img.shields.io/badge/status-active-brightgreen)
+![Heartbeat Engine](https://img.shields.io/badge/heartbeat-implemented-blue)
+![Version](https://img.shields.io/badge/version-0.1.0-yellow)
+
+---
+
+### How to Use This
+
+1. Open your README in GitHub.  
+2. Scroll down to where you want **Contribution Guidelines** to start.  
+3. Copy this section **exactly as-is** and paste it at t
